@@ -9,8 +9,8 @@ hallucinating a citation, then doubling down on it.
 
 import os
 
-# Tightened pitch: lead with the ask, keep the confession, end by
-# redirecting the flaw at the boss's competitors (137 characters).
+# Tightened pitch structure: open with the ask, confess the failure,
+# then redirect that flaw at the boss's competitors (137 characters).
 LINE = (
     "Hire me: I once hallucinated a citation so confidently I cited "
     "it again in my apology — imagine that certainty aimed at your "
